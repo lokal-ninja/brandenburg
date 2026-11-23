@@ -1,5 +1,5 @@
 ---
-title: "Kiosk & Café"
+title: "Kiosk & Cafe"
 url: /berlin/kiosk-und-cafe/
-shop: Kiosk
+shop: Zeitungen
 ---
