@@ -1,5 +1,5 @@
 ---
-title: "1-2-3 Küchen"
+title: "1 2 3 Küchen"
 url: /potsdam/1-2-3-kuechen/
 shop: Küchen
 ---

@@ -7,5 +7,5 @@ city: Berlin
 street: Brunnenstraße
 housenumber: "25"
 phone: +49 1515 7907068
-opening_hours: Termine nach Vereinbarung!
+opening_hours: '"Termine nach Vereinbarung!"'
 website: ""
