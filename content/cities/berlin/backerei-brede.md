@@ -1,5 +1,5 @@
 ---
 title: "Backerei Brede"
 url: /berlin/backerei-brede/
-shop: Instrumente
+shop: Bäckerei
 ---

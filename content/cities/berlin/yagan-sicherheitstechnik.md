@@ -1,5 +1,5 @@
 ---
 title: "Yagan Sicherheitstechnik"
 url: /berlin/yagan-sicherheitstechnik/
-shop: Sicherheit
+shop: Schlüsseldienst
 ---
